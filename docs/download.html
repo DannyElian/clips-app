@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Download CLIPS</title>
+    <meta name="description" content="Download the CLIPS desktop app and run it on your computer." />
+    <link rel="icon" href="favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="nav">
+        <a class="brand" href="index.html">
+          <img src="app-icon.png" width="1024" height="1024" alt="CLIPS app icon" />
+          CLIPS
+        </a>
+        <nav aria-label="Site">
+          <a href="index.html">Home</a>
+          <a href="download.html">Download</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+      </header>
+
+      <article class="legal">
+        <h1>Download CLIPS</h1>
+        <p>
+          CLIPS is desktop software. The zip contains the application source.
+          It does not include your videos or API keys. You run it on your own computer.
+        </p>
+        <p>
+          <a class="btn" href="https://github.com/DannyElian/clips-app/releases/download/v1.0.0/CLIPS.zip">Download CLIPS.zip</a>
+        </p>
+        <p>
+          Source code:
+          <a href="https://github.com/DannyElian/clips-app">github.com/DannyElian/clips-app</a>
+        </p>
+
+        <h2>What you need</h2>
+        <ul>
+          <li>Node.js 18 or newer</li>
+          <li>ffmpeg and ffprobe</li>
+          <li>PostgreSQL, with a database named clips</li>
+          <li>Python 3.11, with Pillow, faster-whisper, and yt-dlp</li>
+          <li>Ollama with the llama3.2 model, used only for titles and descriptions</li>
+        </ul>
+
+        <h2>Install</h2>
+        <ol>
+          <li>Unzip CLIPS.zip.</li>
+          <li>Copy <code>.env.example</code> to <code>.env</code> and fill in your own database URL. TikTok keys are optional and stay in that file.</li>
+          <li>Run <code>npm install</code>.</li>
+          <li>Run <code>./servidor.sh on</code>.</li>
+          <li>Open <a href="http://localhost:8787">http://localhost:8787</a> on that same computer.</li>
+        </ol>
+        <p>
+          <code>./servidor.sh off</code> stops CLIPS and Ollama.
+          <code>./servidor.sh state</code> reports which parts are running.
+          PostgreSQL is left running because it is the database on your machine.
+        </p>
+        <p>If something fails, use <a href="support.html">Support</a>.</p>
+      </article>
+
+      <footer>
+        <p>
+          <a href="index.html">Home</a>
+          <a href="download.html">Download</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </p>
+        <p>© 2026 CLIPS</p>
+      </footer>
+    </div>
+  </body>
+</html>

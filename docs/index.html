@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CLIPS</title>
+    <title>CLIPS — vertical clips for TikTok and Reels</title>
     <meta
       name="description"
-      content="CLIPS turns any video into vertical clips — comedy, reactions, streams, gameplay, IRL — ready for TikTok."
+      content="CLIPS is desktop software that cuts a video or a link into vertical clips, with subtitles, titles, and descriptions, on your computer."
     />
     <link rel="icon" href="favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -19,6 +19,13 @@
           <img src="app-icon.png" width="1024" height="1024" alt="CLIPS app icon" />
           CLIPS
         </a>
+        <nav aria-label="Site">
+          <a href="index.html">Home</a>
+          <a href="download.html">Download</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </nav>
       </header>
 
       <section class="hero">
@@ -26,15 +33,19 @@
         <div>
           <h1>CLIPS</h1>
           <p class="lede">
-            Desktop software for any kind of video: comedy, reactions, streams,
-            gameplay, IRL, podcasts. Import a file or a URL, CLIPS finds the
-            moments, and exports vertical 9:16 clips you can post.
+            Desktop software for comedy, reactions, streams, gameplay, IRL, and podcasts.
+            Import a file or paste a link. CLIPS finds the moments and exports vertical
+            9:16 clips you can post to TikTok.
           </p>
+          <div class="actions">
+            <a class="btn" href="download.html">Download CLIPS</a>
+            <a class="btn ghost" href="#how">How it works</a>
+          </div>
           <div class="pills">
             <span class="pill">Any genre</span>
             <span class="pill">9:16 export</span>
-            <span class="pill">Highlights or splits</span>
-            <span class="pill">TikTok from the app</span>
+            <span class="pill">Highlights, splits, or full video</span>
+            <span class="pill">Runs on your computer</span>
           </div>
         </div>
       </section>
@@ -43,40 +54,93 @@
         <article class="card">
           <h2>One video or two</h2>
           <p>
-            Face over the scene, full frame, or two videos stacked. Optional face
-            detection places the camera pane.
+            Camera on top and the scene below, full frame, or two videos stacked.
+            Face detection places the camera pane. You can also set the crop yourself.
           </p>
         </article>
         <article class="card">
-          <h2>Pick the moments</h2>
+          <h2>Choose the cut</h2>
           <p>
-            Best moments from energy and cuts, or even splits. 360p, 720p, or 1080p.
-            Length and count are yours.
+            Best moments from audio energy and scene changes, even splits, or one
+            export of the whole video. Length, count, and quality are yours, from 360p
+            through 4K. CLIPS does not invent pixels the source does not have.
           </p>
         </article>
         <article class="card">
-          <h2>Publish when you want</h2>
+          <h2>Subtitles on the clip</h2>
           <p>
-            Connect TikTok inside CLIPS and upload a clip you exported. You stay
-            the publisher.
+            Burn captions in three looks: outlined phrase, colored bar, or the spoken
+            word highlighted. Pick color, size, and position. Timing follows the words.
           </p>
         </article>
         <article class="card">
-          <h2>Your files stay local</h2>
+          <h2>Phrase, title, and description</h2>
           <p>
-            Processing runs on your computer. This site does not host your videos.
+            The line on the video and the caption you paste are written from what was
+            actually said. A local model on your machine does that writing. Nothing is
+            sent to a caption service.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Tools on each clip</h2>
+          <p>
+            Transcribe video or audio, translate, write titles and descriptions, cut
+            silences, make a thumbnail from a real frame, or ask a question about the
+            transcript. The original file is kept.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Post to TikTok when you choose</h2>
+          <p>
+            Connect TikTok inside CLIPS and upload a clip you already exported. You
+            remain the publisher. This website is not a login page and does not host
+            your videos.
           </p>
         </article>
       </section>
 
-      <section class="block">
+      <section class="block" id="how">
         <h2>How it works</h2>
         <ol>
-          <li>Open CLIPS on your computer.</li>
-          <li>Drop a file or paste a link. Optionally add a second video.</li>
-          <li>Choose duration, how many clips, and quality.</li>
-          <li>Export, copy the caption, and post.</li>
+          <li>Download CLIPS and open it on your computer at localhost.</li>
+          <li>Drop a video or an audio file, or paste a YouTube, Twitch, or Kick link. A second video is optional.</li>
+          <li>Choose the layout, the length, how many clips, the quality, and whether subtitles and the top phrase are burned in.</li>
+          <li>Export. Copy the description, edit the clip if you want, and post it yourself or send it to TikTok from CLIPS.</li>
         </ol>
+        <p>
+          A link you already downloaded is kept on disk. The next time you use that
+          same link, CLIPS uses the saved file and the saved transcript.
+        </p>
+      </section>
+
+      <section class="block">
+        <h2>What stays on your computer</h2>
+        <table class="specs">
+          <tr><th>Video and audio</th><td>Read and exported on your machine. This website does not upload them.</td></tr>
+          <tr><th>Transcripts and titles</th><td>Stored in a PostgreSQL database on your computer.</td></tr>
+          <tr><th>TikTok</th><td>Optional. Login Kit runs in the desktop app. Tokens stay on your machine.</td></tr>
+          <tr><th>This website</th><td>Product information, download, support, the Privacy Policy, and the Terms of Service.</td></tr>
+        </table>
+      </section>
+
+      <section class="block faq">
+        <h2>Questions</h2>
+        <details>
+          <summary>Is this a website I log into?</summary>
+          <p>No. The public site explains the product. The app runs on your computer. TikTok login, when you want it, happens inside CLIPS.</p>
+        </details>
+        <details>
+          <summary>Which files can I transcribe?</summary>
+          <p>Video files, and audio files such as mp3, wav, m4a, ogg, and flac. The transcript is verbatim. You can copy it or save TXT and SRT.</p>
+        </details>
+        <details>
+          <summary>Where do I get help or read the policies?</summary>
+          <p>
+            <a href="support.html">Support</a>,
+            <a href="privacy.html">Privacy Policy</a>, and
+            <a href="terms.html">Terms of Service</a> are linked in the header and the footer of every page.
+          </p>
+        </details>
       </section>
 
       <footer>
@@ -84,6 +148,13 @@
           <img src="app-icon.png" width="1024" height="1024" alt="CLIPS" />
           <strong style="color: var(--text)">CLIPS</strong>
         </div>
+        <p>
+          <a href="index.html">Home</a>
+          <a href="download.html">Download</a>
+          <a href="support.html">Support</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </p>
         <p>© 2026 CLIPS</p>
       </footer>
     </div>

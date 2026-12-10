@@ -1,24 +1,13 @@
-Resubmission after reviewer notes (Terms of Service, Privacy Policy, Website URL).
+Resubmission after the Website URL review.
 
-CLIPS is a finished desktop product for any kind of vertical clip (comedy, streams, gameplay, IRL, and other video). The official website is a public product homepage (not a login page):
+CLIPS is finished desktop software. The website is a public product site, not a login page and not a single landing screen. Every link in the header and footer opens a working page. There is no “coming soon”, beta, or placeholder button.
 
-- Website / Desktop URL: https://dannyelian.github.io/clips-app/
+- Website URL: https://dannyelian.github.io/clips-app/
+- Download (real zip): https://dannyelian.github.io/clips-app/download.html
+- Support: https://dannyelian.github.io/clips-app/support.html
 - Privacy Policy: https://dannyelian.github.io/clips-app/privacy.html
 - Terms of Service: https://dannyelian.github.io/clips-app/terms.html
 
-App name on this listing must be exactly: CLIPS
-(The website title, brand, Privacy Policy and Terms of Service all say CLIPS.)
+No test account is required. TikTok login happens only inside the local desktop app after the user chooses Connect.
 
-No test account is required. TikTok login happens only inside the local desktop app.
-
-How products and scopes work in CLIPS
-
-Login Kit (Desktop): the user clicks Conectar TikTok. OAuth v2 with PKCE. Redirect URI http://localhost:8787/api/tiktok/callback. Tokens stay on the user’s machine.
-
-user.info.basic: show the connected TikTok display name in CLIPS.
-
-Content Posting API + video.publish: FILE_UPLOAD of clips the user exported, SELF_ONLY until audited.
-
-video.upload: inbox fallback if direct post is not allowed.
-
-We do not use Share Kit, Display API, or other scopes.
+App name: CLIPS
